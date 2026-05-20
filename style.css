@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #f4f7fb;
+    color: #333;
+}
+
+
+header{
+    background: linear-gradient(135deg, #0066cc, #0099ff);
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1{
+    color: white;
+    font-size: 30px;
+}
+
+.logo p{
+    color: white;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover{
+    color: #ffe600;
+}
+
+
+.inicio{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 10%;
+    flex-wrap: wrap;
+}
+
+.inicio-texto{
+    flex: 1;
+    min-width: 300px;
+}
+
+.inicio-texto h2{
+    font-size: 45px;
+    color: #0066cc;
+    margin-bottom: 20px;
+}
+
+.inicio-texto p{
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.btn-inicio{
+    display: inline-block;
+    margin-top: 20px;
+    background: #0099ff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-inicio:hover{
+    background: #0066cc;
+    transform: scale(1.05);
+}
+
+.inicio-imagen{
+    flex: 1;
+    min-width: 300px;
+}
+
+.inicio-imagen img{
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+
+
+.titulo{
+    text-align: center;
+    color: #0066cc;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+
+
+.productos-seccion{
+    padding: 60px 10%;
+}
+
+.busqueda{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+#buscador{
+    width: 100%;
+    max-width: 500px;
+    padding: 14px;
+    border: 2px solid #0099ff;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+}
+
+.contenedor-servicios{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 30px;
+}
+
+.tarjeta{
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.tarjeta:hover{
+    transform: translateY(-7px);
+}
+
+.tarjeta img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido{
+    padding: 20px;
+}
+
+.tarjeta h3{
+    color: #0066cc;
+    margin-bottom: 10px;
+}
+
+.tarjeta p{
+    margin-bottom: 10px;
+}
+
+.boton{
+    background: #0099ff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    background: #0066cc;
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    padding-top: 40px;
+}
+
+.modal-contenido{
+    background: white;
+    margin: auto;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 20px;
+    padding: 25px;
+    animation: aparecer 0.3s ease;
+}
+
+.modal-contenido img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-contenido h2{
+    color: #0066cc;
+    margin-bottom: 15px;
+}
+
+.cerrar{
+    float: right;
+    font-size: 32px;
+    cursor: pointer;
+    color: red;
+}
+
+@media(max-width:768px){
+
+    header{
+        justify-content: center;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .menu{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio-texto h2{
+        font-size: 35px;
+    }
+
+    .titulo{
+        font-size: 30px;
+    }
+
+}
+
+footer{
+    background: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}

@@ -1,0 +1,29 @@
+[
+    {  
+        "id": 1,
+        "nombre": "Crema hidratante facial",
+        "categoria": "Hidratación",
+        "precio":"$8 500",
+        "descripcion": "Crema facial con ácido hialurónico que hidrata profundamente la piel y ayuda a mantener una apariencia fesca y saludable",
+        "beneficios": "Hidratación profunda y suavidad en la piel.",
+        "imagen":"hidratante.png"
+    },
+    {
+        "id":2, 
+        "nombre": "Sérum Vitamina C",
+        "categoria": "Rejuvenecimiento",
+        "precio":"$12 000",
+        "descripcion": "Sérum antioxidante que ayuda a iluminar la piel y reducir manchas",
+        "beneficios": "Aclara manchas y mejora la luminosidad facial.",
+        "imagen":"serum.webp"
+    }, 
+    {
+       "id":3, 
+        "nombre": "Protector Solar Facial SPF 50",
+        "categoria": "Protección",
+        "precio":"$9 500",
+        "descripcion": "Protector solar de rápida absorción que proteje la piel contra rayos UVA y UVB.",
+        "beneficios": "Previene manchas y envejecmiento.",
+        "imagen":"protector.jpg" 
+    }
+]
